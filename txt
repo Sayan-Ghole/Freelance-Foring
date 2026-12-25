@@ -1,0 +1,5 @@
+usn: sayanghole126_db_user
+pass: Ob3AaXXdgflY4olW
+
+compas pass :mongodb+srv://sayanghole126_db_user:Ob3AaXXdgflY4olW@foring.ahaixt3.mongodb.net/
+jwt : c09ea56d20c45f1f4e41b8d102a629cd00fe448b172054bdcfd75b60a08e723adfa6f070b8826eee934b84d9dbe1cbc1
