@@ -1,3 +1,4 @@
+
 # FORING — MERN E-commerce (COD only)
 
 A handmade clay jewellery and lifestyle store starter built with React, Vite, Express and MongoDB. It follows the supplied Foring roadmap and intentionally supports **Cash on Delivery only**. There is no payment gateway or online payment flow.
@@ -53,3 +54,4 @@ At checkout the customer enters delivery details and selects the only available 
 
 ## Important before production
 This is a functional MVP foundation, not a finished audited commerce deployment. Add real product images and business contact/policy details; configure HTTPS, secure cookie/CORS domains, backups, monitoring, transactional stock updates (MongoDB transactions), email/WhatsApp notifications, image upload service, password reset, input schema validation, pagination for admin lists, and tested deployment settings. Custom-order form is currently a visual/request placeholder and does not persist submissions. Do not use the sample admin password in production.
+
